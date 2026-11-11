@@ -219,9 +219,12 @@ def panel_choice_probability(results: list[dict], outdir: Path) -> None:
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--outdir", default="figures/demo", type=Path)
-    p.add_argument("--n-sessions", default=20, type=int)
-    p.add_argument("--seed", default=0, type=int)
+    p.add_argument("--outdir", default="figures/demo", type=Path,
+                   help="directory for the generated figure panels")
+    p.add_argument("--n-sessions", default=20, type=int,
+                   help="number of synthetic sessions to simulate")
+    p.add_argument("--seed", default=0, type=int,
+                   help="random seed for reproducible synthetic data")
     args = p.parse_args()
 
     use_illustrator_style()
