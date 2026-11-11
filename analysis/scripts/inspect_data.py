@@ -144,10 +144,14 @@ def _report_counts_and_rates(units) -> None:
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("path", type=Path, help="path to the .mat file")
-    p.add_argument("--root", default="experiments")
-    p.add_argument("--collection", default="singleunits")
-    p.add_argument("--depth", default=7, type=int)
-    p.add_argument("--tree-only", action="store_true")
+    p.add_argument("--root", default="experiments",
+                   help="top-level struct that holds the unit collection")
+    p.add_argument("--collection", default="singleunits",
+                   help="field under --root that lists the single units")
+    p.add_argument("--depth", default=7, type=int,
+                   help="maximum depth of the printed structure tree")
+    p.add_argument("--tree-only", action="store_true",
+                   help="print the structure tree and stop")
     args = p.parse_args()
 
     if not args.path.exists():
