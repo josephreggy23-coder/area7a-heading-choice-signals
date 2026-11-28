@@ -63,7 +63,8 @@ python analysis/scripts/demo_synthetic.py --outdir figures/demo
 ```
 
 The demo runs the full pipeline on simulated sessions and writes vector panels with CSV/JSON
-sidecars. When the recordings arrive, only the loader changes.
+sidecars. When the recordings arrive, only the loader changes. Use `--n-sessions` and `--seed` to
+vary the simulated cohort.
 
 Once a real `.mat` file is available, inspect its structure before running any analysis:
 
