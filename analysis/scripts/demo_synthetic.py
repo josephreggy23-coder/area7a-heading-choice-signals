@@ -187,6 +187,7 @@ def panel_neurometric(sess, res, outdir: Path) -> None:
 
 
 def panel_choice_probability(results: list[dict], outdir: Path) -> None:
+    """Choice-probability distributions pooled across sessions, by modality."""
     units = pd.concat([pd.DataFrame(r["units"]) for r in results], ignore_index=True)
 
     fig, ax = plt.subplots(figsize=(2.2, 1.9))
