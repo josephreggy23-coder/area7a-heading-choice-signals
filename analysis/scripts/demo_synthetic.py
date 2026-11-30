@@ -120,6 +120,7 @@ def panel_psychometric(sess, res, outdir: Path) -> None:
 
 
 def panel_threshold_vs_prediction(results: list[dict], outdir: Path) -> None:
+    """Measured combined-cue thresholds against the optimal-integration prediction."""
     measured = np.array([r["integration"].sigma_com for r in results])
     predicted = np.array([r["integration"].sigma_pred for r in results])
     ok = np.isfinite(measured) & np.isfinite(predicted)
