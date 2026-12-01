@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Area 7a Heading: read track" width="100%"></p>
+
 # area7a-heading
 
 Visuo-vestibular heading discrimination in macaque posterior parietal **area 7a**.
