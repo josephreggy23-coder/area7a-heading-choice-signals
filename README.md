@@ -39,7 +39,7 @@ analysis/seven_a/     the toolkit
   style.py            Illustrator-safe figure export
 analysis/scripts/     runnable analyses
 analysis/tests/       ground-truth tests
-notes/                literature notes, plot inventory, analysis plan, open questions
+notes/                literature notes, plot inventory, analysis plan, open questions, reply draft
 figures/              regenerated output figures (git-ignored)
 pyproject.toml        project metadata and minimum dependency versions
 ```
