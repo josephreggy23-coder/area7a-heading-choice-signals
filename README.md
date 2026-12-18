@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Visuo-Vestibular Heading Choice Signals in Macaque Area 7a" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # area7a-heading
 
 Visuo-vestibular heading discrimination in macaque posterior parietal **area 7a**.
